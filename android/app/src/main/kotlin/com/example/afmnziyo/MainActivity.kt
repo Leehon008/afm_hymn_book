@@ -1,4 +1,4 @@
-package com.example.afmnziyo
+package com.afmhymn.afmnziyo
 
 import io.flutter.embedding.android.FlutterActivity
 

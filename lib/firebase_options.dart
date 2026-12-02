@@ -63,6 +63,6 @@ class DefaultFirebaseOptions {
     messagingSenderId: '459304810511',
     projectId: 'afmhymn',
     storageBucket: 'afmhymn.firebasestorage.app',
-    iosBundleId: 'com.example.afmnziyo',
+    iosBundleId: 'com.afmhymn.afmnziyo',
   );
 }
